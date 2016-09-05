@@ -1,6 +1,4 @@
-![projectN](../images/ProjectN.png)
-
-![](https://github.com/christianbriggs/ProjectN/blob/wiki/images/ProjectN.png)
+![ProjectN logo](/christianbriggs/ProjectN/raw/master/images/ProjectN.png)
 
 A soup to nuts full-stack project and process.
 
