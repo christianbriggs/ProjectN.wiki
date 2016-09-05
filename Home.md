@@ -10,14 +10,14 @@ What _is_?
   * Analysis
   * Presented findings
   
-## 2. Design
+## Design
 What _could/should/might be_?
 
 * [[Concepts]]: Ideas for describing the current and preferred situation.
 * [[Prototypes]]: Concepts turned into artifacts. 
 * [[Strategy]]: General steps to turn concepts into a real thing.
 
-## 3. Execution
+## Execution
 What _will_ be?
 
 * [[Development]]
