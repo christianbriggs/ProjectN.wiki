@@ -10,7 +10,7 @@
 
 ## Analysis
 
-### Hypotheses
+### Initial Hypotheses
 * H1: The Sift process needs software help
   * Validation: Qualitative, Phenomenological.
 
