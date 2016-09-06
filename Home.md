@@ -1,35 +1,45 @@
-![ProjectN logo](/christianbriggs/ProjectN/raw/master/images/ProjectN.png)
+![](https://github.com/christianbriggs/ProjectN/raw/master/images/ProjectN.png)
+
+# Choir SiftWiki
+
+* Consider these other projects first: [[Choirup]]
+* Context: The ultimate goal of the Choir Sift process is that [[LearnersA+B]] can validate that [[LearnerA]] has [[learned]], [[tried]], [[hacked]] the way [[MentorA]] does a [[SkillSet]]. A secondary goal is that [[EvaluatorA]] (an employer, university, etc) can easily verify and trust the validation.
+* Problem: To achieve this goal, we need to help [[SiftersA+B]] to be more effective, and improve the quality of the insights and artifacts that they produce.
+* Solution: SiftWiki is a platform that organizes the Sift process, freeing up Sifters and Mentors to focus on their interactions.
+* Consider next: [[projectZ]]
 
 ## Analysis
-What _is_?
 
-* [[Predispositions]]: Assumptions and data at the start of the project. 
-* [[Research]]: Steps to confirm/modify predispositions. 
-* [[Insights]]: Products of the research steps, including
-  * Raw data
-  * Analysis
-  * Presented findings
-  
-## Design
-What _could/should/might be_?
+### Hypotheses
+* H1: [predisposition text]
+* H2: [predisposition text]
 
-* [[Concepts]]: Ideas for describing the current and preferred situation.
-* [[Prototypes]]: Concepts turned into artifacts. 
-* [[Strategy]]: General steps to turn concepts into a real thing.
+### Research
+* H1, H2 => O1: [Observation text]
+* H1, H2=> O2: [Observation text]
+* H1, H2=> O3: [Observation text]
 
-## Execution
-What _will_ be?
+### Insights
+* O1 => I1: [Insight text]
+* O2, O3 => I2: [Insight text]
 
-* [[Development]]
-* [[Testing]]
-* [[Sustainment]]
+# Design
 
-# Background
-In recent years, i have pieced together approaches from parts of HCI, Design, Participatory Design, Agile, BDD, TDD, Institutional Analysis, and a few others i am forgetting. I expect that bits of each will show up here. 
+### Concepts
+* I1 => C1: [Concept text]
+* I2 => C2: [Concept  text]
 
-[[Pattern1]]
-[[Pattern2]]
+### Prototypes
+* C1 => [Pr1 text]
+* C2 => [Pr2 text]
 
+### Strategies
+* Pr1 => S1: [Strategy text]
+* Pr2 = S2: [Strategy text]
+
+# Execution
+* S1 => E1: [Execution text]
+* S2 => E2: [Execution text]
 
 
 

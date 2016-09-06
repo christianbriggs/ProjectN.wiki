@@ -1,1 +1,0 @@
-Assumptions and data at the start of the project. 

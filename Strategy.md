@@ -1,1 +1,0 @@
-General steps to turn concepts into a real thing.

@@ -1,1 +1,0 @@
-Ideas for describing the current and preferred situation.
