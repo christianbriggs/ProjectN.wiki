@@ -2,9 +2,6 @@
 * Problem: The problem
 * Solution: The solution
 * Consider next: Pattern4, Pattern5
-* another
-
-
 
 ## Analysis
 
