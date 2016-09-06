@@ -12,6 +12,7 @@
 
 ### Hypotheses
 * H1: The Sift process needs software help
+** Validation: Qualitative, Phenomenological
 
 ### Research Observations
 * H1, H2 => O1: [Research Observation text]
