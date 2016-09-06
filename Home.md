@@ -14,10 +14,10 @@
 * H1: [predisposition text]
 * H2: [predisposition text]
 
-### Research
-* H1, H2 => O1: [Observation text]
-* H1, H2=> O2: [Observation text]
-* H1, H2=> O3: [Observation text]
+### Research Observations
+* H1, H2 => O1: [Research Observation text]
+* H1, H2=> O2: [Research Observation text]
+* H1, H2=> O3: [Research Observation text]
 
 ### Insights
 * O1 => I1: [Insight text]
