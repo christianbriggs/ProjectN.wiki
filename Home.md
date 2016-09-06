@@ -1,5 +1,7 @@
 ![](https://github.com/christianbriggs/ProjectN/raw/master/images/ProjectN.png)
 
+![](https://github.com/christianbriggs/ProjectN/blob/master/images/ProjectN.svg)
+
 # Choir SiftWiki
 
 * Consider these other projects first: [[Choirup]]
