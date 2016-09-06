@@ -27,6 +27,10 @@ What _will_ be?
 # Background
 In recent years, i have pieced together approaches from parts of HCI, Design, Participatory Design, Agile, BDD, TDD, Institutional Analysis, and a few others i am forgetting. I expect that bits of each will show up here. 
 
+[[Pattern1]]
+[[Pattern2]]
+
+
 
 
 
