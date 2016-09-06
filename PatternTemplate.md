@@ -1,4 +1,3 @@
-# Pattern 1
 * Consider these patterns first: Pattern2, Pattern3
 * Problem: The problem
 * Solution: The solution
