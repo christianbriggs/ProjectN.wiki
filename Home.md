@@ -37,9 +37,9 @@
 * Pr1 => S1: [Strategy text]
 * Pr2 = S2: [Strategy text]
 
-# Execution
-* S1 => E1: [Execution text]
-* S2 => E2: [Execution text]
+# Build
+* S1 => B1: [Build text]
+* S2 => B2: [Build text]
 
 
 
