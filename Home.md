@@ -11,8 +11,7 @@
 ## Analysis
 
 ### Hypotheses
-* H1: [predisposition text]
-* H2: [predisposition text]
+* H1: [[Sifting needs a system]]
 
 ### Research Observations
 * H1, H2 => O1: [Research Observation text]
