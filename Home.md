@@ -12,7 +12,7 @@
 
 ### Hypotheses
 * H1: The Sift process needs software help
-  ** Validation: Qualitative, Phenomenological
+  * Validation: Qualitative, Phenomenological from Christian's experience as a Sifter.
 
 ### Research Observations
 * H1, H2 => O1: [Research Observation text]
