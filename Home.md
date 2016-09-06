@@ -12,12 +12,17 @@
 
 ### Hypotheses
 * H1: The Sift process needs software help
-  * Validation: Qualitative, Phenomenological from Christian's experience as a Sifter.
+  * Validation: Qualitative, Phenomenological.
 
 ### Research Observations
-* H1, H2 => O1: [Research Observation text]
-* H1, H2=> O2: [Research Observation text]
-* H1, H2=> O3: [Research Observation text]
+* H1, H2 => O1
+  * Approach: For this simple project, the approach is to rely on qualitative accounts from 45+ Sift interviews. 
+  * Rationale: This is a sample project. A larger project might use different/more extensive approaches.
+  * Observations: 
+    * O1: Each Sift interview generated 1.5-2hrs of HD video, pages of handwritten notes, and a hand-drawn artifact from the Mentor. All artifacts must be available online for Sifters for an extended period of time.
+    * O2: Ideally, two Sifters will be able to coordinate/conduct an interview (including video, archiving) without assistance.
+    * O3: Sifters often find/add data post-interview, which requires that the artifacts in O1 are online, findable, and easily editable.
+    * O4: Sifters to date possess moderate digital fluency, but are willing to learn.
 
 ### Insights
 * O1 => I1: [Insight text]
