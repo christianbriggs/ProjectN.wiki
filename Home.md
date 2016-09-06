@@ -11,7 +11,7 @@
 ## Analysis
 
 ### Hypotheses
-* H1: [[Sifting needs a system]]
+* H1: The Sift process needs software help
 
 ### Research Observations
 * H1, H2 => O1: [Research Observation text]
