@@ -1,6 +1,6 @@
 ![](https://github.com/christianbriggs/ProjectN/raw/master/images/ProjectN.png)
 
-![](https://github.com/christianbriggs/ProjectN/blob/master/images/ProjectN.svg)
+![logo](https://github.com/christianbriggs/ProjectN/blob/master/images/ProjectN.svg)
 
 # Choir SiftWiki
 
