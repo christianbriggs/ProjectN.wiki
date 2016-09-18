@@ -3,4 +3,4 @@ tags: company, project
 
 Choirup page
 
-..mentioned on [[Home]] along with [[projectZ]] 
+..mentioned on [[Home]] along with [[projectZ]].
