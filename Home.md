@@ -1,4 +1,4 @@
-![](https://github.com/christianbriggs/ProjectN/raw/master/images/ProjectN.png)
+![ProjectN logo](wiki/images/ProjectN.png)
 
 # Choir SiftWiki
 
