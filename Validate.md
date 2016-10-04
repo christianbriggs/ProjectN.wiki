@@ -1,0 +1,1 @@
+Determine the usefulness, accuracy, quality of data based on a set of criteria.
