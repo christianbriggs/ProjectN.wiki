@@ -2,8 +2,8 @@
 
 # Choir SiftWiki
 
-* Consider these other projects first [[Choirup]].
-* 
+* Consider these other projects first [[Choirup]]..
+*
 * Context The ultimate goal of the Choir Sift process is that [[LearnersA+B]] can validate that [[LearnerA]] has [[learned]], [[tried]], [[hacked]] the way [[MentorA]] does a [[SkillSet]]. A secondary goal is that [[EvaluatorA]] (an employer, university, etc) can easily verify and trust the validation.
 * Problem To achieve this goal, we need to help [[SiftersA+B]] to be more effective, and improve the quality of the insights and artifacts that they produce.
 * Solution SiftWiki is a platform that organizes the Sift process, freeing up Sifters and Mentors to focus on their interactions.
